@@ -12,7 +12,7 @@
 
 
 - Paddle development and test standard environment
-   - will release a stable version next Wednesday(paddle-fluid:cuda8.0_cudnn5_v2)
+   - will release a stable version next Wednesday (paddle-fluid:cuda8.0_cudnn5_v2)
    - entrance
         - http://wiki.baidu.com/pages/viewpage.action?pageId=491475809
 
