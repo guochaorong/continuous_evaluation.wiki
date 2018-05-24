@@ -3,7 +3,8 @@
 ### guochaorong
 
 - CI environment on paddle standard environment  
-   - CI job：https://paddleci.ngrok.io/viewLog.html?tab=buildLog&buildTypeId=GuochaorongPaddleTest_PrCi&buildId=36743
+   - CI job：
+      - https://paddleci.ngrok.io/viewLog.html?tab=buildLog&buildTypeId=GuochaorongPaddleTest_PrCi&buildId=36743
    - issue：
       - https://github.com/PaddlePaddle/Paddle/issues/10784
       - https://github.com/PaddlePaddle/Paddle/issues/10783
