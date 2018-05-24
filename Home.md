@@ -16,7 +16,7 @@
    - entrance
         - http://wiki.baidu.com/pages/viewpage.action?pageId=491475809
 
-- CE log optimization and CE model PR monitoring
+- CE optimization and CE model PR monitoring
   - issue
      - https://github.com/PaddlePaddle/continuous_evaluation/issues/53
      - https://github.com/PaddlePaddle/Paddle/issues/10897
