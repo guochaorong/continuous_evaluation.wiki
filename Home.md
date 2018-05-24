@@ -2,7 +2,7 @@
 
 ### guochaorong
 
-- CI environment on paddle standard environment  
+- CI environment on Baidu paddle standard environment  
    - CI job：
       - https://paddleci.ngrok.io/viewLog.html?tab=buildLog&buildTypeId=GuochaorongPaddleTest_PrCi&buildId=36743
    - issue：
@@ -11,7 +11,7 @@
       - https://github.com/PaddlePaddle/Paddle/issues/10880
 
 
-- Paddle development and test standard environment
+- Baidu Paddle development and test standard environment
    - will release a stable version next Wednesday (paddle-fluid:cuda8.0_cudnn5_v2)
    - entrance
         - http://wiki.baidu.com/pages/viewpage.action?pageId=491475809
