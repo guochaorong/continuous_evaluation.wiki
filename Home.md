@@ -25,3 +25,22 @@
      - https://github.com/PaddlePaddle/continuous_evaluation/pull/49
 
   
+
+ 
+
+### guochaorong
+
+- CE frameworks
+  - issue
+     - https://github.com/PaddlePaddle/continuous_evaluation/issues/61
+  - pr
+     - https://github.com/PaddlePaddle/continuous_evaluation/pull/59
+     - https://github.com/PaddlePaddle/continuous_evaluation/pull/60
+     - https://github.com/PaddlePaddle/continuous_evaluation/pull/55
+     - https://github.com/PaddlePaddle/continuous_evaluation/pull/58
+     - https://github.com/PaddlePaddle/continuous_evaluation/pull/54
+  - wiki
+     - https://github.com/PaddlePaddle/continuous_evaluation/wiki/CE-%E5%80%BC%E7%8F%AD%E6%89%8B%E5%86%8C
+
+ benchmark
+     - environment built for Random model testing (Monitoring illegal access and convergence of model) 
