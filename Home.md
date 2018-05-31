@@ -42,5 +42,5 @@
   - wiki
      - https://github.com/PaddlePaddle/continuous_evaluation/wiki/CE-%E5%80%BC%E7%8F%AD%E6%89%8B%E5%86%8C
 
- benchmark
+ - benchmark
      - environment built for Random model testing (Monitoring illegal access and convergence of model) 
